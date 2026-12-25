@@ -1,6 +1,6 @@
 cask "pouch" do
-  version "2.1.3"
-  sha256 "6f77500c2659fc3b54f2f07bd2ad1e73f12a3325b700b453de55aef957aa1f3f"
+  version "2.2.0"
+  sha256 "24955a066fd56cc66ee030a81240e5771a15ced07c7cf5b410f7fd44abef658c"
 
   url "https://github.com/leaker/pouch/releases/download/v#{version}/Pouch-#{version}.dmg"
   name "Pouch"
